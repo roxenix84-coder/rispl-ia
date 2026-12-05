@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One tree: sandalwood planted on your own land | Royal Indian Sandalwood</title>
+<meta name="description" content="Royal Indian Sandalwood plants Indian sandalwood on your own land and cares for it for years, led by scientists. The land and the trees stay yours.">
+<link rel="icon" href="../media/rispl-logo-black.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--k:#050505;--w:#F5F4F0;--d:#9a9994;--s:"Hanken Grotesk",system-ui,sans-serif;--c:"Cormorant Garamond",Georgia,serif;--bar:9vh}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+body{background:var(--k);color:var(--w);font:400 18px/1.5 var(--s);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.film{height:760vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;overflow:hidden}
+.shot{position:absolute;inset:0;opacity:0;will-change:opacity,transform}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shade{position:absolute;inset:0;background:#000;opacity:.34}
+/* letterbox */
+.lb{position:absolute;left:0;right:0;height:var(--bar);background:var(--k);z-index:3;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,3vw,40px);font:500 12px var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--d)}
+.lb.t{top:0}.lb.b{bottom:0}
+.logo{border:1px dashed var(--d);padding:5px 9px}
+.lb a{display:inline-flex;align-items:center;min-height:44px;color:var(--w);text-decoration:none;border-bottom:1px solid var(--w)}
+.prog{flex:1;height:1px;background:#ffffff33;margin:0 24px;position:relative}
+.prog i{position:absolute;left:0;top:0;height:1px;background:var(--w);width:0}
+/* title + subtitles */
+.title{position:absolute;inset:0;z-index:2;display:grid;place-items:center;text-align:center;pointer-events:none}
+.title h1{font:500 clamp(72px,17vw,280px)/.82 var(--c);letter-spacing:-.03em}
+.title h1{text-shadow:0 2px 40px #000a}
+.title p{display:inline-block;font:500 13px var(--s);letter-spacing:.2em;text-transform:uppercase;margin-top:28px;background:#050505e6;padding:8px 14px}
+.subs{position:absolute;left:0;right:0;bottom:calc(var(--bar) + 5vh);z-index:2;display:grid;justify-items:center;padding:0 20px;text-align:center}
+.subs p{grid-area:1/1;max-width:26em;font:500 clamp(22px,2.5vw,36px)/1.25 var(--c);background:#050505e6;padding:.35em .7em;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.subs p.on{opacity:1;transform:none}
+.subs em{font-style:italic}
+.hint{position:absolute;left:50%;bottom:calc(var(--bar) + 2vh);transform:translateX(-50%);z-index:2;font:500 11px var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--w);transition:opacity .4s}
+/* credits */
+.credits{padding:20vh 24px 12vh;text-align:center}
+.credits .role{font:500 12px var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--d);margin-top:9vh}
+.credits .name{font:500 clamp(34px,5.4vw,84px)/1.05 var(--c);margin-top:10px}
+.credits .small{font:500 clamp(22px,2.4vw,34px)/1.3 var(--c);max-width:24em;margin:10px auto 0}
+.rise{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s}.rise.in{opacity:1;transform:none}
+.after{border-top:1px solid #ffffff22;display:grid;grid-template-columns:1fr 1fr;gap:6vw;padding:12vh clamp(20px,6vw,96px)}
+.after h2{font:500 clamp(34px,4.4vw,68px)/1 var(--c);letter-spacing:-.01em;margin-bottom:20px}
+.after p{color:var(--d);max-width:30em}
+select,.btn{height:54px;font:500 15px var(--s);border-radius:0}
+select{background:var(--k);color:var(--w);border:1px solid var(--d);padding:0 14px;min-width:260px}
+.btn{display:inline-flex;align-items:center;gap:14px;padding:0 24px;background:var(--w);color:var(--k);text-decoration:none;border:0;cursor:pointer;letter-spacing:.04em}
+.btn:hover{background:var(--d)}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.slot{border:1px dashed var(--d);padding:14px;color:var(--d);font-size:13px;margin-top:20px;max-width:30em}
+footer{padding:24px clamp(20px,6vw,96px);border-top:1px solid #ffffff22;color:var(--d);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+:focus-visible{outline:2px solid var(--w);outline-offset:4px}
+@media(max-width:760px){:root{--bar:8vh}.lb .hide{display:none}.after{grid-template-columns:1fr}select{min-width:0;width:100%}.row .btn{width:100%;justify-content:space-between}}
+@media(prefers-reduced-motion:reduce){.subs p,.rise{transition:none}}
+.lb .rlogo img{width:40px;height:40px}.lb a.rlogo{border:0}
+
+/* ---- film shots, end credits, leader ---- */
+.shot video{width:100%;height:100%;object-fit:cover;display:block}
+.film-b{position:absolute;right:clamp(16px,3vw,40px);bottom:calc(var(--bar) + 2vh);z-index:4;min-height:44px;padding:0 14px;background:#050505e6;color:var(--w);border:1px solid #fff6;font:500 12px var(--s);letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.film-b:hover{background:var(--w);color:var(--k)}
+footer.roll{display:block;position:relative;padding:calc(var(--bar) + 6vh) 24px calc(var(--bar) + 8vh);text-align:center;border-top:1px solid #ffffff22;color:var(--w);font-size:18px}
+.roll .lb{position:absolute}.roll .lb.t{top:0}.roll .lb.b{bottom:0}
+.roll .role{font:500 12px var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--d);margin-top:9vh}
+.roll .name{font:500 clamp(40px,7vw,112px)/1 var(--c);margin-top:8px}
+.roll .small{font:500 clamp(22px,2.4vw,34px)/1.3 var(--c);max-width:26em;margin:10px auto 0;overflow-wrap:anywhere}
+.roll .tiny{color:var(--d);font-size:14px;max-width:34em;margin:14px auto 0}
+.roll a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px;transition:letter-spacing .5s cubic-bezier(.2,.7,.1,1),opacity .3s}
+.roll .name a:hover{letter-spacing:.04em;font-style:italic}
+.roll a.u,.roll .small a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.roll .links{font:500 clamp(20px,2.2vw,30px)/1.5 var(--c);max-width:30em;margin:6px auto 0}
+.roll .links.sm{font-size:clamp(17px,1.5vw,21px)}
+.roll .links i{font-style:normal;color:var(--d);margin:0 .35em}
+.roll .links:hover a{opacity:.45}.roll .links a:hover{opacity:1;font-style:italic}
+.roll .fin{font:italic 500 clamp(44px,8vw,128px)/.95 var(--c);margin-top:16vh;letter-spacing:-.02em}
+.pre{display:none}
+.pl .pre{position:fixed;inset:0;z-index:99;background:#050505;color:#fff;display:grid;place-content:center;justify-items:center;gap:28px;transition:opacity .5s}
+.pl .pre::before,.pl .pre::after{content:"";position:absolute;background:#ffffff38}
+.pl .pre::before{left:0;right:0;top:50%;height:1px}.pl .pre::after{top:0;bottom:0;left:50%;width:1px}
+.pl-go .pre{opacity:0;pointer-events:none}
+.pre-ring{position:relative;width:min(46vw,46vh);aspect-ratio:1;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;background:#050505;z-index:1}
+.pre-ring i{position:absolute;inset:0;border-radius:50%;background:conic-gradient(#ffffff30 var(--a,0deg),transparent 0);animation:presweep .34s linear 3}
+.pre-ring b{grid-area:1/1;font:500 min(26vw,26vh)/1 var(--c);opacity:0;animation:prenum .34s steps(1) forwards}
+.pre-ring b:nth-of-type(2){animation-delay:.34s}.pre-ring b:nth-of-type(3){animation-delay:.68s;animation-fill-mode:both;animation-name:prelast}
+.pre span{font:500 12px var(--s);letter-spacing:.2em;text-transform:uppercase;z-index:1;background:#050505;padding:4px 10px}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes presweep{to{--a:360deg}}
+@keyframes prenum{0%{opacity:1}100%{opacity:0}}
+@keyframes prelast{0%{opacity:1}100%{opacity:1}}
+@media(max-width:760px){.film-b{right:16px}}
+</style></head><body id="top"><script>(function(){var d=document.documentElement;if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('pl');function go(){setTimeout(function(){d.classList.add('pl-go');setTimeout(function(){d.classList.remove('pl','pl-go')},500)},1050)}if(document.readyState==='loading')addEventListener('DOMContentLoaded',go);else go()})()</script><div class="pre" aria-hidden="true"><div class="pre-ring"><i></i><b>3</b><b>2</b><b>1</b></div><span>Royal Indian Sandalwood · Reel 1</span></div>
+
+<section class="film" id="film" aria-label="One tree, from the land to the harvest">
+  <div class="stage">
+    <div class="shot"><video muted loop playsinline preload="none" poster="../media/mature.jpg" aria-label="A grown plantation filmed from the air, red tracks between the trees"><source src="../media/mature.mp4" type="video/mp4"></video></div>
+    <div class="shot"><img src="../media/P0328-1600.webp" alt="A cleared field of red soil, fenced, under a grey sky"></div>
+    <div class="shot"><img src="../media/P0278-tie-1400.webp" alt="A young sandalwood plant tied with rope beside a trunk"></div>
+    <div class="shot"><video muted loop playsinline preload="none" poster="../media/grove-rows.jpg" aria-label="Walking between straight rows of grown sandalwood trees"><source src="../media/grove-rows.mp4" type="video/mp4"></video></div>
+    <div class="shot"><video muted loop playsinline preload="none" poster="../media/heartwood-crosscut.jpg" aria-label="The cut end of a sandalwood log, dark heartwood at its centre"><source src="../media/heartwood-crosscut.mp4" type="video/mp4"></video></div>
+    <div class="shot"><img src="../media/aerial-mid.jpg" alt="A grown plantation seen from the air"></div>
+    <div class="shade"></div>
+    <div class="lb t"><a class="rlogo" href="#top"><img src="../media/rispl-logo-gold.webp" width="56" height="56" alt="Royal Indian Sandalwood, home"></a><span class="hide" id="chap">Royal Indian Sandalwood presents</span><a href="#start">Request a land assessment</a></div>
+    <div class="title" id="title"><div><h1>One tree.</h1><p>Indian sandalwood, planted on your own land</p></div></div>
+    <div class="subs" id="subs">
+      <p>Before this tree was a tree, somebody stood on the land and checked the soil, the water and the site.</p>
+      <p>They wrote down what they found. <em>Advice in writing</em> comes before any planting.</p>
+      <p>It did not go into the ground alone. Sandalwood feeds through the roots of a host plant, so the two are planted together.</p>
+      <p>Then the long part. Every year: a visit, pest control, records, advice on protecting it.</p>
+      <p>Nothing about those years looks dramatic. That is the point.</p>
+      <p>When the heartwood is ready, the paperwork matters as much as the tree: the permits your State asks for, and who may buy the wood.</p>
+      <p>Royal Indian Sandalwood does all of this on your own land. <em>The land and the trees stay yours.</em></p>
+    </div>
+    <div class="hint" id="hint">Scroll slowly ↓</div>
+    <button type="button" class="film-b" id="filmB" aria-pressed="false">Pause film</button>
+    <div class="lb b"><span id="tc">YEAR 00</span><span class="prog"><i id="bar"></i></span><span class="hide">Royal Indian Sandalwood</span></div>
+  </div>
+</section>
+
+<section class="credits">
+  <p class="role rise">A plantation service by</p><p class="name rise">Royal Indian Sandalwood</p>
+  <p class="role rise">Founder scientist</p><p class="name rise">Dr K T Chandrashekar</p>
+  <p class="role rise">Founder scientist</p><p class="name rise">G Ravikumar</p>
+  <p class="role rise">CEO</p><p class="name rise">Rajan B Shetty</p>
+  <p class="role rise">Supporting cast</p><p class="small rise">The host plants. Your caretaker, trained by us. The soil, the water and the site.</p>
+  <p class="role rise">Made for</p><p class="small rise">Landowners and families. Farmland developers and builders. Temples, mathas and trusts. Farmers with large land.</p>
+  <p class="role rise">Owned, throughout, by</p><p class="name rise"><em>You.</em></p>
+</section>
+
+<section class="after">
+  <div><h2>What the law says in your State</h2><p>Rules on felling, moving and selling sandalwood differ from State to State. Choose your State to read what we found, with the source and the date.</p>
+    <form class="row" onsubmit="return false"><select data-states aria-label="Your State" required><option value="">Your State</option></select><button class="btn">See what we found →</button></form></div>
+  <div id="start"><h2>Your tree’s first scene is a site visit.</h2><p>We visit, check the soil, the water and the site, and advise you in writing. Nothing is planted until you have read it.</p>
+    <div class="row"><a class="btn" href="#start" data-ask>Request a land assessment →</a></div>
+    <p style="margin-top:20px">The land and the trees stay yours, under a written agreement. Our fees pay for our work.</p></div>
+</section>
+<footer class="roll">
+  <div class="lb t"><span>End of reel 1</span><span class="hide">Credits</span><a href="#top">Watch it again ↑</a></div>
+  <p class="role">To speak to the cast</p>
+  <p class="name"><a href="https://wa.me/919004013140" rel="noopener">WhatsApp us</a></p>
+  <p class="name"><a href="tel:+919004013140">+91 90040 13140</a></p>
+  <p class="small"><a href="mailto:info@royalindiansandalwood.com">info@royalindiansandalwood.com</a></p>
+  <p class="role">Locations</p>
+  <p class="small">MSR Boys Hostel, 6, 7th Main Road,<br>M S Ramaiah Nagar, Mathikere,<br>Bengaluru 560054, Karnataka<br><a class="u" href="https://www.google.com/maps/search/?api=1&amp;query=13.0329,77.5636" rel="noopener">Open in Maps</a></p>
+  <p class="tiny">Registered office: Ward 9, Block 65-2, Mayanna Layout, near Jindhal, Srikanthapura, Bengaluru 560073, Karnataka</p>
+  <p class="role">Further viewing</p>
+  <p class="links"><a href="../../ia-draft/how-it-works.html">How it works</a> <i>·</i> <a href="../../ia-draft/services.html">Services</a> <i>·</i> <a href="../../ia-draft/who-we-work-with.html">Who we work with</a> <i>·</i> <a href="../../ia-draft/sandalwood-law.html">Sandalwood law by State</a> <i>·</i> <a href="../../ia-draft/plantations.html">Our plantations</a> <i>·</i> <a href="../../ia-draft/about.html">About RISPL</a> <i>·</i> <a href="../../ia-draft/journal.html">Journal</a> <i>·</i> <a href="../../ia-draft/contact.html">Contact</a></p>
+  <p class="role">Reading matter</p>
+  <p class="links"><a href="../../ia-draft/how-it-works-questions.html">Questions and answers</a> <i>·</i> <a href="../../ia-draft/how-it-works-ownership-and-fees.html">Ownership and fees</a> <i>·</i> <a href="../../ia-draft/services-training.html">Training</a> <i>·</i> <a href="../../ia-draft/about-documents.html">Company documents</a> <i>·</i> <a href="../../ia-draft/journal-newsletter.html">Newsletter</a></p>
+  <p class="role">Also showing</p>
+  <p class="links"><a href="https://www.youtube.com/@royalindiansandalwood23" rel="noopener">YouTube</a> <i>·</i> <a href="https://www.instagram.com/royalindiansandalwood/" rel="noopener">Instagram</a> <i>·</i> <a href="https://www.facebook.com/people/ROYAL-Indian-Sandalwood/100094127224742/" rel="noopener">Facebook</a> <i>·</i> <a href="#top" data-sandaura>Sandaura</a></p>
+  <p class="role">The small print</p>
+  <p class="links sm"><a href="../../ia-draft/privacy.html">Privacy notice</a> <i>·</i> <a href="../../ia-draft/terms.html">Terms of use</a> <i>·</i> <a href="../../ia-draft/accessibility.html">Accessibility</a> <i>·</i> <a href="../../ia-draft/contact-choices.html">See, correct or delete my data</a> <i>·</i> <a href="../../ia-draft/sitemap.html">Site map</a></p>
+  <p class="fin">Year 00 is yours to call.</p>
+  <div class="lb b"><span>© <span id="cy">2026</span> Royal Indian Sandalwood Pvt Ltd</span><span class="prog"><i style="width:100%"></i></span><span class="hide">15 to 30 years or more · every tree is different</span></div>
+</footer>
+
+<script>
+const film=document.getElementById('film'),shots=[...document.querySelectorAll('.shot')],subs=[...document.querySelectorAll('#subs p')];
+const title=document.getElementById('title'),tc=document.getElementById('tc'),bar=document.getElementById('bar'),chap=document.getElementById('chap'),hint=document.getElementById('hint');
+// each shot: [start, end] in film progress, zoom from→to, transform origin
+const S=[[0,.16,1.0,1.18,'50% 45%'],[.13,.34,1.25,1.05,'60% 60%'],[.31,.52,1.05,1.3,'40% 50%'],[.49,.70,1.35,1.08,'50% 70%'],[.67,.86,1.1,1.4,'45% 40%'],[.83,1,1.45,1.0,'50% 45%']];
+const T=[[.10,.20],[.20,.30],[.33,.46],[.50,.60],[.60,.68],[.71,.83],[.87,1.01]];
+const C=['Royal Indian Sandalwood presents','Scene 1 · The land','Scene 2 · The pair','Scene 3 · The years','Scene 4 · The wood','Scene 5 · Yours'];
+const cl=v=>Math.max(0,Math.min(1,v));
+function frame(){
+  const r=film.getBoundingClientRect(),p=cl(-r.top/(r.height-innerHeight));
+  S.forEach(([a,b,z0,z1,o],i)=>{const t=cl((p-a)/(b-a));const fin=cl((p-a)/.03),fout=i===S.length-1?1:cl((b-p)/.03);
+    const el=shots[i];el.style.opacity=i===0&&p<a+.03?1:Math.min(fin,fout);el.style.transformOrigin=o;el.style.transform=`scale(${(z0+(z1-z0)*t).toFixed(4)})`});
+  title.style.opacity=cl(1-p/.07);title.style.transform=`scale(${1+p*1.5})`;
+  hint.style.opacity=p<.02?1:0;
+  subs.forEach((s,i)=>s.classList.toggle('on',p>=T[i][0]&&p<T[i][1]));
+  const yr=p<.33?0:p<.87?Math.round((p-.33)/(.54)*30):30;
+  tc.textContent='YEAR '+String(yr).padStart(2,'0');bar.style.width=(p*100).toFixed(2)+'%';
+  chap.textContent=C[p<.1?0:p<.33?1:p<.5?2:p<.71?3:p<.87?4:5];
+}
+addEventListener('scroll',()=>requestAnimationFrame(frame),{passive:true});addEventListener('resize',frame);frame();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.4});
+document.querySelectorAll('.rise').forEach(e=>io.observe(e));
+</script>
+<script>
+(function(){var vs=[].slice.call(document.querySelectorAll('.shot video')),b=document.getElementById('filmB'),off=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function lab(){b.textContent=off?'Play film':'Pause film';b.setAttribute('aria-pressed',off)}lab();
+function sync(){vs.forEach(function(v){var on=!off&&parseFloat(v.parentNode.style.opacity||0)>.05&&document.getElementById('film').getBoundingClientRect().bottom>0;if(on){if(v.paused)v.play().catch(function(){})}else if(!v.paused)v.pause()})}
+addEventListener('scroll',function(){requestAnimationFrame(sync)},{passive:true});setTimeout(sync,400);
+b.onclick=function(){off=!off;lab();sync()};
+document.getElementById('cy').textContent=new Date().getFullYear()})();
+</script>
+<script src="../shared.js"></script>
+</body></html>

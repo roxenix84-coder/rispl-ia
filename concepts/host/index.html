@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Never alone: sandalwood planted with its host on your own land | Royal Indian Sandalwood</title>
+<meta name="description" content="Royal Indian Sandalwood plants Indian sandalwood on your own land and cares for it for years, led by scientists. The land and the trees stay yours.">
+<link rel="icon" href="../media/rispl-logo-black.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--pk:#FF4B86;--k:#0A0A0A;--w:#fff;--d:"Big Shoulders Display",Impact,sans-serif;--t:"Spectral",Georgia,serif;--split:50}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--k);color:var(--k);font:400 19px/1.5 var(--t);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.bw{filter:grayscale(1) contrast(1.25) brightness(.9)}
+/* hero: two halves that lean on each other */
+.hero{position:relative;height:100vh;min-height:620px;overflow:hidden;background:var(--pk);cursor:ew-resize}
+.hero .ph{position:absolute;inset:0;width:calc(var(--split)*1%);overflow:hidden}
+.hero .ph img{position:absolute;left:0;top:0;width:calc(10000%/var(--split));max-width:none;height:100%;object-fit:cover}
+.stick{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:10px 3vw;background:var(--k);transform:translateY(-100%);transition:transform .35s cubic-bezier(.2,.7,.1,1)}
+.stick.on{transform:none}
+.stick nav{display:flex;gap:28px}
+.stick nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--w);font:700 15px var(--d);letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
+.stick nav a:hover{color:var(--pk)}
+.stick .btn{background:var(--pk);color:var(--k);min-height:44px}
+.ph-slot{border:2px dashed currentColor;padding:16px;font:700 13px var(--d);letter-spacing:.1em;text-transform:uppercase;min-height:120px;display:flex;align-items:flex-end}
+.slots{display:grid;gap:12px}
+.word{position:absolute;left:0;right:0;font:900 clamp(120px,27vw,430px)/.78 var(--d);letter-spacing:-.02em;text-transform:uppercase;white-space:nowrap;pointer-events:none}
+.w1{top:9vh;padding-left:3vw}.w2{bottom:15vh;text-align:right;padding-right:3vw}
+.word.wt{color:var(--w);clip-path:inset(-20% calc(100% - var(--split)*1%) -20% 0)}
+.bar{position:absolute;top:0;bottom:0;left:calc(var(--split)*1%);width:2px;background:var(--k)}
+.top{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:20px 3vw;z-index:3;pointer-events:none}
+.top>*{pointer-events:auto}
+.logo{border:1px dashed var(--w);color:var(--w);padding:6px 10px;font:700 12px var(--d);letter-spacing:.12em;text-transform:uppercase;background:#0008}
+.btn{display:inline-flex;align-items:center;gap:14px;min-height:52px;padding:0 22px;background:var(--k);color:var(--w);font:700 18px var(--d);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:var(--w);color:var(--k)}
+.sub{position:absolute;left:3vw;right:3vw;bottom:28px;display:flex;justify-content:space-between;gap:24px;align-items:end;z-index:2;pointer-events:none}
+.sub p{max-width:26em;background:var(--k);color:var(--w);padding:14px 18px;font-size:18px;line-height:1.4}
+.sub span{font:700 13px var(--d);letter-spacing:.14em;text-transform:uppercase;background:var(--k);color:var(--w);padding:6px 10px}
+/* pairs */
+.pair{display:grid;grid-template-columns:1fr 1fr;min-height:86vh}
+.half{position:relative;padding:8vh 4vw;display:flex;flex-direction:column;justify-content:space-between;gap:40px;overflow:hidden;transition:opacity .35s,clip-path 1.1s cubic-bezier(.2,.7,.1,1)}
+.half.p{background:var(--pk)}.half.k{background:var(--k);color:var(--w)}.half.wh{background:var(--w)}
+.half.img{padding:0}.half.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.half h2{font:900 clamp(56px,8.4vw,136px)/.84 var(--d);text-transform:uppercase;letter-spacing:-.01em}
+.half p{max-width:24em}
+.lab{font:700 13px var(--d);letter-spacing:.16em;text-transform:uppercase}
+/* the two halves start apart and close the gap */
+.pair .half:first-child{clip-path:inset(0 7% 0 0)}.pair .half:last-child{clip-path:inset(0 0 0 7%)}
+.pair.in .half{clip-path:inset(0)}
+/* without the other, it fades */
+.pair:hover .half{opacity:.38}.pair:hover .half:hover{opacity:1}
+.cap{position:absolute;left:14px;bottom:12px;font:700 11px var(--d);letter-spacing:.12em;text-transform:uppercase;color:var(--w);background:#000a;padding:4px 8px}
+.strip{background:var(--w);padding:9vh 4vw}
+.strip h3{font:900 clamp(40px,6vw,96px)/.9 var(--d);text-transform:uppercase;max-width:14em}
+.who{display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border-top:2px solid var(--k)}
+.who a{display:flex;align-items:flex-end;min-height:150px;padding:16px 16px 16px 0;border-right:2px solid var(--k);text-decoration:none;font:700 clamp(22px,2.2vw,32px)/1 var(--d);text-transform:uppercase;transition:background .2s,padding .2s}
+.who a:last-child{border:0}.who a:hover{background:var(--pk);padding-left:16px}
+.law{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+select{height:52px;min-width:280px;padding:0 14px;border:2px solid var(--k);background:var(--w);font:400 17px var(--t);border-radius:0}
+.names{display:grid;gap:6px}.names b{font:900 clamp(36px,4.6vw,72px)/.9 var(--d);text-transform:uppercase;display:block}
+.names span{font-style:italic}
+.end{background:var(--pk);padding:14vh 4vw;text-align:center}
+.end h2{font:900 clamp(72px,15vw,240px)/.8 var(--d);text-transform:uppercase}
+.end p{max-width:28em;margin:28px auto 32px}
+footer{background:var(--k);color:#bbb;padding:24px 4vw;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px}
+:focus-visible{outline:3px solid var(--k);outline-offset:3px;box-shadow:0 0 0 6px var(--w)}
+@media(max-width:760px){
+ .hero{cursor:default}.w1{top:12vh}.w2{bottom:30vh}.sub{flex-direction:column;align-items:flex-start}.sub span{display:none}.stick nav{display:none}
+ .pair{grid-template-columns:1fr;min-height:0}.half{min-height:62vh;padding:48px 20px}.half.img{min-height:48vh}
+ .pair .half:first-child{clip-path:inset(0 0 28px 0)}.pair .half:last-child{clip-path:inset(28px 0 0 0)}.pair.in .half{clip-path:inset(0)}
+ .pair:hover .half{opacity:1}
+ .who{grid-template-columns:1fr 1fr}.who a{min-height:110px;border-bottom:2px solid var(--k)}.who a:nth-child(2n){border-right:0}
+ .strip{padding:56px 20px}select{min-width:0;width:100%}.law .btn{width:100%;justify-content:space-between}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.pair .half{clip-path:none!important}}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);color:#fff;background:#000}
+.slots{grid-template-columns:1fr 1fr}.slots img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero .ph img{object-position:38% 50%}
+@media(max-width:900px){.sub p{font-size:16px;padding:12px 14px}}
+
+/* ---- film, footer of pairs, preloader ---- */
+.half.img video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film-b{position:absolute;left:14px;bottom:12px;min-height:44px;padding:0 14px;background:var(--k);color:var(--w);border:0;font:700 14px var(--d);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.film-b:hover{background:var(--pk);color:var(--k)}
+footer.foot{display:block;padding:0;background:var(--k);color:var(--w);font-size:16px}
+.big-pair{display:grid;grid-template-columns:1fr 1fr}
+.big-pair a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;min-height:38vh;padding:4vh 4vw;text-decoration:none;font:900 clamp(34px,6vw,104px)/.84 var(--d);text-transform:uppercase;overflow-wrap:anywhere;transition:flex .5s,background .25s,color .25s}
+.big-pair small{font:700 13px var(--d);letter-spacing:.16em}
+.big-pair .bl{background:var(--pk);color:var(--k);text-align:right;align-items:flex-end}
+.big-pair .br{background:var(--k);color:var(--w)}
+.big-pair .bl:hover{background:var(--w)}.big-pair .br:hover{background:var(--w);color:var(--k)}
+.big-pair.sm a{min-height:24vh;font-size:clamp(20px,2.6vw,44px);line-height:.95}
+.big-pair.sm .bl{background:var(--w);color:var(--k)}.big-pair.sm .bl:hover{background:var(--pk)}
+.big-pair.sm .br{background:var(--pk);color:var(--k)}.big-pair.sm .br:hover{background:var(--w)}
+.prs{padding:6vh 0;border-bottom:2px solid #fff3}
+.pr{display:grid;grid-template-columns:1fr 44px 1fr;align-items:center}
+.pr a{display:flex;align-items:center;min-height:48px;padding:0 3vw;font:700 clamp(18px,1.9vw,28px)/1 var(--d);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;color:var(--w);transition:color .2s,transform .35s cubic-bezier(.2,.7,.1,1)}
+.pr .l{justify-content:flex-end;text-align:right}
+.pr i{font:900 22px var(--d);font-style:normal;color:var(--pk);text-align:center;transition:transform .35s cubic-bezier(.2,.7,.1,1)}
+.pr:hover .l{transform:translateX(3vw);color:var(--pk)}.pr:hover .r{transform:translateX(-3vw);color:var(--pk)}.pr:hover i{transform:rotate(90deg) scale(1.4)}
+.foot-end{display:flex;justify-content:space-between;gap:10px 32px;flex-wrap:wrap;padding:20px 4vw 24px;color:#bbb;font-size:14px}
+.pre{display:none}
+.pl .pre{position:fixed;inset:0;z-index:99;display:grid;grid-template-columns:1fr 1fr;pointer-events:none}
+.pre-l,.pre-r{display:flex;align-items:center;overflow:hidden;transition:transform .7s cubic-bezier(.7,0,.2,1)}
+.pre-l{background:var(--k);color:var(--w);justify-content:flex-end;animation:prel .55s cubic-bezier(.2,.8,.2,1) both}
+.pre-r{background:var(--pk);color:var(--k);animation:prer .55s cubic-bezier(.2,.8,.2,1) both}
+.pre b{font:900 clamp(56px,13vw,220px)/.8 var(--d);padding:0 1.2vw}
+.pl-go .pre-l{transform:translateX(-100%)}.pl-go .pre-r{transform:translateX(100%)}
+@keyframes prel{from{transform:translateX(-100%)}}@keyframes prer{from{transform:translateX(100%)}}
+@media(max-width:900px){.big-pair a{min-height:26vh;padding:24px 16px;font-size:clamp(30px,9.4vw,60px)}.big-pair.sm{grid-template-columns:1fr}.big-pair.sm a{min-height:0;padding:24px 16px;font-size:24px;text-align:left;align-items:flex-start}
+ .pr{grid-template-columns:1fr 28px 1fr}.pr a{padding:6px 10px;font-size:16px}.pr:hover .l,.pr:hover .r{transform:none}.foot-end{padding:20px 16px 24px}}
+</style></head><body id="top"><script>(function(){var d=document.documentElement;if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('pl');function go(){setTimeout(function(){d.classList.add('pl-go');setTimeout(function(){d.classList.remove('pl','pl-go')},700)},1000)}if(document.readyState==='loading')addEventListener('DOMContentLoaded',go);else go()})()</script><div class="pre" aria-hidden="true"><div class="pre-l"><b>NEVER</b></div><div class="pre-r"><b>ALONE</b></div></div>
+
+<div class="stick" id="stick"><a class="rlogo" href="#top"><img src="../media/rispl-logo-gold.webp" width="56" height="56" alt="Royal Indian Sandalwood, home"></a><nav><a href="#pair">The pair</a><a href="#yours">Ownership</a><a href="#steps">The four stages</a><a href="#law">Your State</a></nav><a class="btn" href="#start" data-ask>Show us your land →</a></div>
+<section class="hero" id="hero" aria-label="Never alone" tabindex="0">
+  <div class="ph"><img class="bw" src="../media/P0278-tie-1400.webp" width="1400" height="1082" alt="A young sandalwood plant tied with rope beside a trunk, in red soil"></div>
+  <div class="word w1" aria-hidden="true">Never</div><div class="word w1 wt" aria-hidden="true">Never</div>
+  <div class="word w2" aria-hidden="true">Alone</div><div class="word w2 wt" aria-hidden="true">Alone</div>
+  <div class="bar"></div>
+  <div class="top"><a class="rlogo" href="#top"><img src="../media/rispl-logo-gold.webp" width="56" height="56" alt="Royal Indian Sandalwood, home"></a><a class="btn" href="#start" data-ask>Show us your land →</a></div>
+  <div class="sub"><p><strong>Indian sandalwood cannot grow by itself.</strong> It lives by joining its roots to a host plant. Royal Indian Sandalwood plants the two together on your own land, and stays beside them for years.</p><span>Move across ↔</span></div>
+</section>
+<h1 class="vh">Never alone: Indian sandalwood, planted with its host on your own land</h1>
+
+<section class="pair" id="pair">
+  <div class="half wh"><span class="lab">The tree</span><h2>It feeds through another plant's roots</h2><p>Sandalwood is a root parasite. A seedling planted on its own weakens and fails. Planted beside the right host, it fastens on underground and grows.</p></div>
+  <div class="half p"><span class="lab">Its host</span><h2>So we always plant two</h2><p>We plant sandalwood together with its host plants, chosen for your soil and water. Choosing and managing the host is where decades of study show.</p></div>
+</section>
+
+<section class="pair" id="yours">
+  <div class="half img"><img class="bw" src="../media/land.webp" width="2000" height="1125" loading="lazy" alt="Newly planted red land under a wide sky, fenced along its far edge"></div>
+  <div class="half k"><span class="lab">Your land</span><h2>Yours.<br>Still yours.</h2><p>We are a service on your land. The land and the trees stay the owner’s, at planting, in year ten and at harvest. Our fees pay for our work.</p><p><a class="btn" style="background:var(--pk);color:var(--k)" href="#">Ownership and fees →</a></p></div>
+</section>
+
+<section class="pair" id="steps">
+  <div class="half p"><span class="lab">You</span><h2>Show us the land</h2><p>A landowner, a farm-owner, a family, a trust. You bring the site and the questions.</p></div>
+  <div class="half wh"><span class="lab">Us · 1</span><h2>We tell you in writing</h2><p>Land assessment: we visit, check the soil, the water and the site, and advise you in writing. If sandalwood does not belong there, we say so.</p></div>
+</section>
+<section class="pair">
+  <div class="half k"><span class="lab">Us · 2</span><h2>We plant the pair</h2><p>Planting: sandalwood together with its host plants, set out by people who have studied the tree for decades.</p></div>
+  <div class="half p"><span class="lab">Your caretaker</span><h2>Learns the work</h2><p>We train your caretaker, so the person who is on the land every day knows what the trees need.</p></div>
+</section>
+<section class="pair">
+  <div class="half wh"><span class="lab">The trees</span><h2>Take fifteen to thirty years</h2><p>Nobody sells a slower thing. A plantation is lost or kept in the long middle, when nothing seems to happen.†</p></div>
+  <div class="half img"><img class="bw" src="../media/plant.webp" width="900" height="1600" loading="lazy" alt="A woman bends to press a young plant into red soil"></div>
+</section>
+<section class="pair">
+  <div class="half p"><span class="lab">Us · 3</span><h2>We keep coming back</h2><p>Yearly care: an optional contract for visits, pest control, records and protection advice.</p></div>
+  <div class="half k"><span class="lab">Us · 4</span><h2>Until the wood is ready</h2><p>Harvest: when the trees are ready, we explain the permits your State asks for and who may buy the wood.</p></div>
+</section>
+
+<section class="pair">
+  <div class="half wh"><span class="lab">Where</span><h2>Our trees are growing</h2><div class="slots"><img class="bw" src="../media/aerial-mid.jpg" width="1440" height="810" loading="lazy" alt="A grown plantation seen from the air"><img class="bw" src="../media/pond.webp" width="1920" height="1080" loading="lazy" alt="A plantation around a pond, seen from the air"></div><p><a class="btn" href="#">See our plantations →</a></p></div>
+  <div class="half img"><video class="bw" muted loop playsinline preload="none" poster="../media/grove-rows.jpg" data-film aria-label="Walking between straight rows of grown sandalwood trees"><source src="../media/grove-rows.mp4" type="video/mp4"></video><button type="button" class="film-b" id="filmB" aria-pressed="false">Pause film</button></div>
+</section>
+
+<section class="strip" id="law">
+  <h3>Two scientists and a CEO stand behind every pair.</h3>
+  <div class="pair" style="min-height:0;margin-top:40px;gap:4vw">
+    <div class="names"><b>Dr K T Chandrashekar</b><span>founder scientist</span><b style="margin-top:18px">G Ravikumar</b><span>founder scientist</span><b style="margin-top:18px">Rajan B Shetty</b><span>CEO</span></div>
+    <div><p style="max-width:26em">Rules on felling, moving and selling sandalwood differ from State to State. Choose your State to read what we found, with the source and the date.</p>
+      <form class="law" onsubmit="return false"><select data-states aria-label="Your State" required><option value="">Your State</option></select><button class="btn">See what we found →</button></form></div>
+  </div>
+  <h3 style="margin-top:12vh">Who we stand beside.</h3>
+  <div class="who"><a href="#">Landowners and families</a><a href="#">Farmland developers and builders</a><a href="#">Temples, mathas and trusts</a><a href="#">Farmers with large land</a></div>
+</section>
+
+<section class="end" id="start">
+  <h2>Your land.<br>Our science.</h2>
+  <p>It starts with one visit and one written report. Nothing is planted until you have read it.</p>
+  <a class="btn" href="#start" data-ask>Request a land assessment →</a>
+</section>
+<footer class="foot">
+  <div class="big-pair"><a class="bl" href="https://wa.me/919004013140" rel="noopener"><small>You</small>WhatsApp us</a><a class="br" href="tel:+919004013140"><small>Us</small>+91 90040 13140</a></div>
+  <div class="big-pair sm"><a class="bl" href="mailto:info@royalindiansandalwood.com"><small>Write</small>info@royalindiansandalwood.com</a><a class="br" href="https://www.google.com/maps/search/?api=1&amp;query=13.0329,77.5636" rel="noopener"><small>Visit · Open in Maps</small>MSR Boys Hostel, 6, 7th Main Road, M S Ramaiah Nagar, Mathikere, Bengaluru 560054, Karnataka</a></div>
+  <div class="prs"><div class="pr"><a class="l" href="../../ia-draft/how-it-works.html">How it works</a><i>+</i><a class="r" href="../../ia-draft/services.html">Services</a></div><div class="pr"><a class="l" href="../../ia-draft/who-we-work-with.html">Who we work with</a><i>+</i><a class="r" href="../../ia-draft/sandalwood-law.html">Sandalwood law by State</a></div><div class="pr"><a class="l" href="../../ia-draft/plantations.html">Our plantations</a><i>+</i><a class="r" href="../../ia-draft/about.html">About RISPL</a></div><div class="pr"><a class="l" href="../../ia-draft/journal.html">Journal</a><i>+</i><a class="r" href="../../ia-draft/contact.html">Contact</a></div><div class="pr"><a class="l" href="../../ia-draft/how-it-works-questions.html">Questions and answers</a><i>+</i><a class="r" href="../../ia-draft/how-it-works-ownership-and-fees.html">Ownership and fees</a></div><div class="pr"><a class="l" href="../../ia-draft/services-training.html">Training</a><i>+</i><a class="r" href="../../ia-draft/about-documents.html">Company documents</a></div><div class="pr"><a class="l" href="../../ia-draft/journal-newsletter.html">Newsletter</a><i>+</i><a class="r" href="../../ia-draft/privacy.html">Privacy notice</a></div><div class="pr"><a class="l" href="../../ia-draft/terms.html">Terms of use</a><i>+</i><a class="r" href="../../ia-draft/accessibility.html">Accessibility</a></div><div class="pr"><a class="l" href="../../ia-draft/contact-choices.html">See, correct or delete my data</a><i>+</i><a class="r" href="../../ia-draft/sitemap.html">Site map</a></div><div class="pr"><a class="l" href="https://www.youtube.com/@royalindiansandalwood23" rel="noopener">YouTube</a><i>+</i><a class="r" href="https://www.instagram.com/royalindiansandalwood/" rel="noopener">Instagram</a></div><div class="pr"><a class="l" href="https://www.facebook.com/people/ROYAL-Indian-Sandalwood/100094127224742/" rel="noopener">Facebook</a><i>+</i><a class="r" href="#top" rel="noopener" data-sandaura>Sandaura</a></div></div>
+  <div class="foot-end"><span>Registered office: Ward 9, Block 65-2, Mayanna Layout, near Jindhal, Srikanthapura, Bengaluru 560073, Karnataka</span><span>© <span id="cy">2026</span> Royal Indian Sandalwood Pvt Ltd · 15 to 30 years or more; every tree is different.</span></div>
+</footer>
+
+<script>
+const hero=document.getElementById('hero'),root=document.documentElement;
+let target=50,cur=50;
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;let user=false,t0=performance.now();
+const setT=x=>{const r=hero.getBoundingClientRect();user=true;target=Math.max(12,Math.min(88,(x-r.left)/r.width*100))};
+hero.addEventListener('pointermove',e=>setT(e.clientX));
+hero.addEventListener('touchmove',e=>setT(e.touches[0].clientX),{passive:true});
+hero.addEventListener('pointerleave',()=>{user=false;t0=performance.now()});
+hero.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){user=true;target=Math.max(12,Math.min(88,target+(e.key==='ArrowLeft'?-6:6)))}});
+// until someone touches it, the two halves lean on each other slowly
+(function tick(now){if(!user&&!calm)target=50+Math.sin((now-t0)/2600)*9;cur+=(target-cur)*.08;root.style.setProperty('--split',cur.toFixed(2));requestAnimationFrame(tick)})(t0);
+const stick=document.getElementById('stick');addEventListener('scroll',()=>stick.classList.toggle('on',scrollY>innerHeight*.9),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.2});
+document.querySelectorAll('.pair').forEach(p=>io.observe(p));
+</script>
+<script>
+(function(){var v=document.querySelector('video[data-film]'),b=document.getElementById('filmB'),off=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function lab(){b.textContent=off?'Play film':'Pause film';b.setAttribute('aria-pressed',off)}lab();
+new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!off)v.play().catch(function(){});else v.pause()})},{threshold:.25}).observe(v);
+b.onclick=function(){off=!off;lab();off?v.pause():v.play().catch(function(){})};
+document.getElementById('cy').textContent=new Date().getFullYear()})();
+</script>
+<script src="../shared.js"></script>
+</body></html>

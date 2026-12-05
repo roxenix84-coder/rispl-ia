@@ -1,0 +1,30 @@
+@font-face { font-family: "Anek Latin"; src: url("./f/anek-latin.woff2") format("woff2"); font-weight: 100 800; font-stretch: 75% 125%; font-display: swap; }
+@property --a { syntax: "<number>"; inherits: true; initial-value: 25; }
+@property --b { syntax: "<number>"; inherits: true; initial-value: 50; }
+@property --c { syntax: "<number>"; inherits: true; initial-value: 75; }
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.875rem; --text-sm: 1rem; --text-md: 1.125rem; --text-lg: 1.375rem; --text-xl: 1.75rem; --text-2xl: 2.25rem; --text-3xl: 3rem;
+  --text-giant: clamp(3.5rem, 12.5vw, 13.5rem);
+  --text-beat: clamp(2.5rem, 7.4vw, 8rem);
+  --text-section: clamp(2.5rem, 5.4vw, 6.25rem);
+  --text-title: clamp(1.625rem, 1.5vw + 1.1rem, 2.75rem);
+  --text-lead: clamp(1.1875rem, 0.5vw + 1.05rem, 1.5rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 240ms; --dur-long: 560ms; --dur-scene: 1100ms;
+  --color-error: oklch(46% 0.2 27); --color-success: oklch(46% 0.12 150);
+  --container: 1440px; --gutter: 56px; --gap-columns: 32px; --section-gap-s: 112px; --section-gap: 152px; --section-gap-l: 192px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  /* kumkum pink, black, white: the page is a gate cut in pink, and the land is behind it */
+  --color-paper: oklch(98.6% 0.004 350); --color-paper-2: oklch(94.6% 0.01 350); --color-paper-3: oklch(90% 0.016 350);
+  --color-ink: oklch(15.5% 0.012 350); --color-ink-2: oklch(30% 0.014 350); --color-muted: oklch(44% 0.016 350);
+  --color-rule: oklch(15.5% 0.012 350 / 0.22);
+  --color-field: oklch(70% 0.215 358);             /* kumkum pink */
+  --color-accent: oklch(15.5% 0.012 350); --color-accent-ink: oklch(98.6% 0.004 350); --color-focus: oklch(15.5% 0.012 350);
+  --color-on-dark: oklch(98.6% 0.004 350); --color-on-dark-2: oklch(85% 0.012 350);
+  --color-rule-dark: oklch(98.6% 0.004 350 / 0.28);
+  --font-display: "Anek Latin", ui-sans-serif, system-ui, sans-serif; --font-body: "Anek Latin", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
+  --radius-card: 0px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.03em;
+  --header-h: 76px;
+}

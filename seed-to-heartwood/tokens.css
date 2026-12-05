@@ -1,0 +1,29 @@
+@font-face { font-family: "Anek Latin"; src: url("./f/anek-latin.woff2") format("woff2"); font-weight: 100 800; font-stretch: 75% 125%; font-display: swap; }
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.125rem; --text-lg: 1.375rem; --text-xl: 1.75rem; --text-2xl: 2.25rem; --text-3xl: 3rem;
+  --text-hero: clamp(2.5rem, 5.4vw + 0.4rem, 6.25rem);
+  --text-giant: clamp(3.5rem, 11.5vw, 12rem);
+  --text-section: clamp(2.25rem, 3.6vw + 0.6rem, 4.5rem);
+  --text-title: clamp(1.5rem, 1.2vw + 1rem, 2.25rem);
+  --text-lead: clamp(1.1875rem, 0.5vw + 1rem, 1.5rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 240ms; --dur-long: 520ms; --dur-scene: 1100ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 152px; --section-gap-l: 184px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  /* the land's own three grounds: white light, laterite soil, canopy shade */
+  --color-paper: oklch(99.2% 0.004 110); --color-paper-2: oklch(96% 0.006 150); --color-paper-3: oklch(92% 0.01 150);
+  --color-ink: oklch(21% 0.03 152); --color-ink-2: oklch(33% 0.03 152); --color-muted: oklch(46% 0.02 152);
+  --color-rule: oklch(21% 0.03 152 / 0.18);
+  --color-accent: oklch(50% 0.145 41); --color-accent-ink: oklch(99% 0.006 90); --color-focus: oklch(50% 0.145 41);
+  --color-soil: oklch(50% 0.145 41); --color-soil-deep: oklch(40% 0.12 41);
+  --color-canopy: oklch(21% 0.03 152); --color-canopy-2: oklch(27% 0.035 152);
+  --color-on-dark: oklch(97% 0.008 100); --color-on-dark-2: oklch(84% 0.015 120);
+  --color-rule-dark: oklch(97% 0.008 100 / 0.22);
+  --color-gold: oklch(80% 0.11 85);
+  --font-display: "Anek Latin", ui-sans-serif, system-ui, sans-serif; --font-body: "Anek Latin", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
+  --radius-card: 2px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.022em;
+  --header-h: 84px;
+}
